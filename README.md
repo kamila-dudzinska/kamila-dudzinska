@@ -23,7 +23,7 @@ Ask me about: Purchase-to-Pay, SAP Ariba data, invoice and PO processes
 </p>
 <p align="center">
   
-<img src="https://skillicons.dev/icons?i=python,sqlite,postgres,vscode,git,github" />
+<img src="https://skillicons.dev/icons?i=python,sqlite,postgres,mysql,vscode,git,github" />
 </p>
 <p>
   <br>
@@ -39,6 +39,8 @@ Ask me about: Purchase-to-Pay, SAP Ariba data, invoice and PO processes
 <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white" />
   
 <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+
+<img src="https://img.shields.io/badge/pgAdmin-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   
 <img src="https://img.shields.io/badge/Outlook-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" />
   
@@ -103,6 +105,5 @@ Desktop app that creates realistic, GDPR-safe Purchase Order data in the SAP Ari
 
 [![Kamila Dudzińska](https://img.shields.io/badge/Kamila%20Dudzińska-ff69b4?style=for-the-badge)](mailto:kamila.dudzinska@onet.pl)
 [![Email](https://img.shields.io/badge/Email-555555?style=for-the-badge)](mailto:kamila.dudzinska@onet.pl)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/flagship-web/in/kamila-dudzi%C5%84ska-856bb31b8/)
+[![LinkedIn](https://www.linkedin.com/in/kamila-dudzi%C5%84ska-856bb31b8/)
 
--->

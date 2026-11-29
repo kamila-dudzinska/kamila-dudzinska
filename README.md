@@ -64,18 +64,19 @@ Ask me about: Purchase-to-Pay, SAP Ariba data, invoice and PO processes
   
 <img src="https://img.shields.io/badge/Excel-3E6B57?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 
-### Procurement & AP Automation
+## Featured Projects
 <table width="100%">
+<!-- Rząd 1: automatyzacje PTP/AP -->
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
   
 <!-- Invio -->
   
-<a href="https://github.com/kamila-dudzinska/Invio"><img src="images/report_invio_tall.png" width="100%" alt="Invio – Price Mismatch" /></a>
+<a href="https://github.com/kamila-dudzinska/Invio"><img src="https://raw.githubusercontent.com/kamila-dudzinska/Invio/main/images/report_invio.png" width="100%" alt="Invio – Price Mismatch" /></a>
   
-<h4><a href="https://github.com/kamila-dudzinska/Invio">Invio – Price Mismatch</a></h4>
+<h3><a href="https://github.com/kamila-dudzinska/Invio">Invio – Price Mismatch</a></h3>
   
-<p>Flags PO vs invoice price mismatches and emails the right people automatically.</p>
+<p>Compares PO and invoice net amounts, flags price mismatches and emails the right people automatically. The "older brother" of Mobi.</p>
   
 <img src="https://img.shields.io/badge/Python-B04A8C?style=flat-square&logo=python&logoColor=white" />
   
@@ -85,15 +86,15 @@ Ask me about: Purchase-to-Pay, SAP Ariba data, invoice and PO processes
   
 <img src="https://img.shields.io/badge/ReportLab_PDF-703F6A?style=flat-square" />
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
   
 <!-- Mobi -->
   
-<a href="https://github.com/kamila-dudzinska/Mobi---PTP"><img src="images/report_admin_tall.png" width="100%" alt="Mobi – GR Missing" /></a>
+<a href="https://github.com/kamila-dudzinska/Mobi---PTP"><img src="https://raw.githubusercontent.com/kamila-dudzinska/Mobi---PTP/main/images/report_admin.png" width="100%" alt="Mobi – GR Missing" /></a>
   
-<h4><a href="https://github.com/kamila-dudzinska/Mobi---PTP">Mobi – GR Missing</a></h4>
+<h3><a href="https://github.com/kamila-dudzinska/Mobi---PTP">Mobi – GR Missing</a></h3>
   
-<p>Finds POs without Goods Receipt, sends reminder emails and a PDF report for the admin.</p>
+<p>Reads an Ariba PO export, finds orders without Goods Receipt and sends reminder emails to requestors, plus a short PDF report for the admin.</p>
   
 <img src="https://img.shields.io/badge/Python-B04A8C?style=flat-square&logo=python&logoColor=white" />
   
@@ -101,15 +102,18 @@ Ask me about: Purchase-to-Pay, SAP Ariba data, invoice and PO processes
   
 <img src="https://img.shields.io/badge/Outlook-5FA37A?style=flat-square&logo=microsoftoutlook&logoColor=white" />
 </td>
-<td width="33%" valign="top">
+</tr>
+<!-- Rząd 2: pełny proces ETL + własny program -->
+<tr>
+<td width="50%" valign="top">
   
 <!-- SAP Ariba Mock Data Generator -->
   
-<a href="https://github.com/kamila-dudzinska/SAP-Ariba-Mock-Data-Generator-for-Procurement-Analytics"><img src="https://raw.githubusercontent.com/kamila-dudzinska/SAP-Ariba-Mock-Data-Generator-for-Procurement-Analytics/main/images/gui_i.png" width="100%" alt="SAP Ariba Mock Data Generator" /></a>
+<a href="https://github.com/kamila-dudzinska/SAP-Ariba-Mock-Data-Generator-for-Procurement-Analytics"><img src="images/sap_generator.png" width="100%" alt="SAP Ariba Mock Data Generator" /></a>
   
-<h4><a href="https://github.com/kamila-dudzinska/SAP-Ariba-Mock-Data-Generator-for-Procurement-Analytics">SAP Ariba Mock Data Generator</a></h4>
+<h3><a href="https://github.com/kamila-dudzinska/SAP-Ariba-Mock-Data-Generator-for-Procurement-Analytics">SAP Ariba Mock Data Generator</a></h3>
   
-<p>Desktop app that creates realistic, GDPR-safe SAP Ariba PO data for practising analytics.</p>
+<p>My own desktop app that creates realistic, GDPR-safe Purchase Order data in the SAP Ariba format, so I can practise analytics without real company data.</p>
   
 <img src="https://img.shields.io/badge/Python-B04A8C?style=flat-square&logo=python&logoColor=white" />
   
@@ -119,21 +123,15 @@ Ask me about: Purchase-to-Pay, SAP Ariba data, invoice and PO processes
   
 <img src="https://img.shields.io/badge/Windows_installer-703F6A?style=flat-square&logo=windows&logoColor=white" />
 </td>
-</tr>
-</table>
-<!-- Sekcja 2: pełny proces ETL + dashboard, na całą szerokość -->
-### End-to-End ETL & Sales Dashboard
-<table width="100%">
-<tr>
-<td width="100%" valign="top">
+<td width="50%" valign="top">
   
 <!-- Vilio -->
   
-<a href="https://github.com/kamila-dudzinska/VIlio-Sales-Analytics-ETL-Process-and-Dashboard"><img src="https://raw.githubusercontent.com/kamila-dudzinska/VIlio-Sales-Analytics-ETL-Process-and-Dashboard/main/images/main_page.png" width="100%" alt="Vilio – Sales Analytics" /></a>
+<a href="https://github.com/kamila-dudzinska/VIlio-Sales-Analytics-ETL-Process-and-Dashboard"><img src="images/vilio_tall.png" width="100%" alt="Vilio – Sales Analytics (ETL)" /></a>
   
-<h4><a href="https://github.com/kamila-dudzinska/VIlio-Sales-Analytics-ETL-Process-and-Dashboard">Vilio – Sales Analytics</a></h4>
+<h3><a href="https://github.com/kamila-dudzinska/VIlio-Sales-Analytics-ETL-Process-and-Dashboard">Vilio – Sales Analytics (ETL)</a></h3>
   
-<p>Sales report for a fictional online store: data cleaning in Python, a star schema in SQLite and an interactive Power BI dashboard.</p>
+<p>End-to-end sales report for a fictional online store: data cleaning in Python, a star schema in SQLite and an interactive Power BI dashboard.</p>
   
 <img src="https://img.shields.io/badge/Python-B04A8C?style=flat-square&logo=python&logoColor=white" />
   
